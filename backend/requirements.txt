@@ -1,0 +1,36 @@
+# FastAPI
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.17
+
+# Database (SQLite — zero setup)
+sqlalchemy==2.0.36
+alembic==1.14.0
+
+# Vector DB (pure Python, no Docker needed)
+chromadb==0.5.15
+
+# AI / LLM
+anthropic==0.40.0
+openai==1.55.0
+httpx==0.27.2
+
+# PDF Parsing
+pymupdf==1.24.14
+
+# Vector / ML
+numpy==2.1.3
+scikit-learn==1.5.2
+sentence-transformers==3.0.1
+
+# Utils
+pydantic==2.9.2
+pydantic-settings==2.6.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+tiktoken==0.8.0
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
